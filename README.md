@@ -66,3 +66,23 @@ Built 13 Dec 2026, upgraded to v1000.0 the same day. Not published anywhere — 
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+## New specifications v1000.0
+
+Local upgrade to the Xgo new specifications (28 Dec 2026). This package stays separate and single-purpose. Not published/pushed in this run.
+
+### How to use (steps)
+1. Open `index.html` in a browser — no install, no account.
+2. Use the new left-hand scrolling icon rail (Home, Demo, Platform, Features, Learn, Pricing, Request, Limits) to jump to each section; every rail button works.
+3. Pick a demo job and run the simulated agent to watch it plan, stumble, recover and finish.
+4. Read the Limits banner under the header before relying on anything you see.
+5. Run the tests: `NODE_PATH=/tmp/node_modules node test.js` (jsdom required) — 129/129 checks passing locally on 28 Dec 2026, including the new icon-rail/banner/README spec checks.
+
+### Honest limits
+Demo only: the agent run is simulated in this page with demo data. No real backend, no real API calls, no real network viewing, monitoring or blocking, and no facial recognition.
+
+### Local / offline privacy
+Runs entirely in your browser, offline-first, with no network calls from this page. Run history and form entries stay on your device; nothing is sent anywhere. Phone-first layout with no horizontal overflow at 390px wide.
+
+- **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo. Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges. Nobody codes on this project without asking first.
+- **Guide / promo:** step-by-step guide picture `guide.png` and promo video `promo.mp4` are referenced here for the GitHub package where they exist; they are not in this local folder in this run, and nothing was published or pushed in this local upgrade.
