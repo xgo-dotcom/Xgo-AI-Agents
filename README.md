@@ -4,7 +4,7 @@ An original Xgo AI agent platform page, inspired in layout only by the temporal.
 
 - **Version:** v1000.0
 - **Format:** Single-file HTML (`index.html`, ~53 KB) — open it in any modern browser, phone or desktop. No build step, no server, no dependencies, no external requests.
-- **Suggested price:** US$19
+- **Suggested price:** A$20/month
 - **Tests:** `test.js` in this folder — run with `NODE_PATH=/tmp/node_modules node test.js`
 
 > **Version numbers are labels.** v1000.0 does not mean a thousand releases happened — it is the label for the final milestone in the changelog below. Each milestone grouped real improvements; there were no empty version bumps.
@@ -24,7 +24,7 @@ An original Xgo AI agent platform page, inspired in layout only by the temporal.
 - **How a reliable agent works** — 6 cards: plan first, run step by step, remember where it left off, retry safely, ask a human when it matters, show its work.
 - **Features** — 6 cards: durable runs, readable step plans, bounded logged retries, human checkpoints, clear logs, works beside your tools.
 - **Learn more** — 7 expandable answers (what a durable agent is, which jobs suit it, what an agent should never do alone, how the agent remembers where it left off, can more than one job run at a time, what keyboard shortcuts exist, is this page a real platform?) with a **debounced search box** that filters the answers, plus an **Honest limits** block.
-- **Pricing** — one simple price, US$19 suggested, one-time; "No payment is taken on this page."
+- **Pricing** — one simple price, A$20/month suggested, subscription; "No payment is taken on this page."
 - **Request a demo form** — name, email, team/company (optional), message (optional). **Sends nothing anywhere**: submitting shows a local confirmation on the page only, with a local validity check first. No data leaves the page, nothing is stored.
 
 ## Changelog — grouped by milestone
@@ -50,7 +50,7 @@ An original Xgo AI agent platform page, inspired in layout only by the temporal.
 ## Testing
 
 - `node --check` on the extracted inline script: passes (19,504 bytes of script).
-- jsdom load test (`test.js`, run with `NODE_PATH=/tmp/node_modules node test.js`): **122 checks, 122 passed** — covers version v1000.0 everywhere (and no stale v1.0 strings), hero copy and both buttons, nav, no external resources, no network calls, no inline handlers, no Temporal mentions, the demo's initial state, task switching (including the 3 new jobs), a full simulated run (plan logged, all 5 steps done, simulated failure, retry of only that step, recovery, 100% progress, summary shown, focus moved to the summary), copy run summary, run history (saved after a run, newest-first, kept across reset, cleared on demand), a second and third task run that also recover, theme toggle (dark default, light saved to localStorage, label flips), keyboard shortcuts (digits select jobs), learn-more search (filter to 1 answer, no-match note, restore all 7), mobile menu open/close, visibility-pause and DOM-caching and debounce code guards, all content sections (6 how-it-works cards, 6 feature cards, 7 learn-more items, US$19 pricing), the local-only form (invalid submit shows a local error, valid submit shows a local confirmation naming the person and saying nothing was sent), and the responsive/dark-theme/light-theme CSS guards. The suite grew from 69 checks at v1.0 to 122 at v1000.0.
+- jsdom load test (`test.js`, run with `NODE_PATH=/tmp/node_modules node test.js`): **122 checks, 122 passed** — covers version v1000.0 everywhere (and no stale v1.0 strings), hero copy and both buttons, nav, no external resources, no network calls, no inline handlers, no Temporal mentions, the demo's initial state, task switching (including the 3 new jobs), a full simulated run (plan logged, all 5 steps done, simulated failure, retry of only that step, recovery, 100% progress, summary shown, focus moved to the summary), copy run summary, run history (saved after a run, newest-first, kept across reset, cleared on demand), a second and third task run that also recover, theme toggle (dark default, light saved to localStorage, label flips), keyboard shortcuts (digits select jobs), learn-more search (filter to 1 answer, no-match note, restore all 7), mobile menu open/close, visibility-pause and DOM-caching and debounce code guards, all content sections (6 how-it-works cards, 6 feature cards, 7 learn-more items, A$20/month pricing), the local-only form (invalid submit shows a local error, valid submit shows a local confirmation naming the person and saying nothing was sent), and the responsive/dark-theme/light-theme CSS guards. The suite grew from 69 checks at v1.0 to 122 at v1000.0.
 
 ## How to run
 
@@ -86,3 +86,12 @@ Runs entirely in your browser, offline-first, with no network calls from this pa
 
 - **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo. Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges. Nobody codes on this project without asking first.
 - **Guide / promo:** step-by-step guide picture `guide.png` and promo video `promo.mp4` are referenced here for the GitHub package where they exist; they are not in this local folder in this run, and nothing was published or pushed in this local upgrade.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
