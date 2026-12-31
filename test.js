@@ -176,7 +176,7 @@ function check(name, ok) {
   check("learn-more has shortcuts answer", /keyboard shortcuts/i.test(d.getElementById("learn").textContent));
   check("learn-more has durable-memory answer", /remember where it left off/i.test(d.getElementById("learn").textContent));
   check("honest limits block present", /Honest limits/.test(d.getElementById("learn").textContent));
-  check("pricing shows US$19", /US\$19/.test(d.getElementById("pricing").textContent));
+  check("pricing shows A$20/month", /A\$20\/month/.test(d.getElementById("pricing").textContent));
   check("pricing lists six jobs + history + shortcuts", /Six demo jobs/.test(d.getElementById("pricing").textContent));
   check("pricing says no payment taken here", /No payment is taken on this page/.test(d.getElementById("pricing").textContent));
   check("footer states demo only + no backend", /no real backend/.test(d.querySelector("footer").textContent));
